@@ -18,7 +18,8 @@ This is the **backend** for the Book Management Dashboard project. It provides A
 
 1. Create a database in MySQL, for example:
 
-   # sql query ---- CREATE DATABASE book_management;
+   * sql query :  **CREATE DATABASE book_management;**  
+
 
 2. Create a table `books`:
 
